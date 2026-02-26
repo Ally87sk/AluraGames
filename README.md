@@ -23,7 +23,6 @@ O **AluGames** é uma aplicação de console desenvolvida em **Kotlin** que perm
 | **Kotlin** | Linguagem base, utilizando `data classes`, `companion objects` e `init` blocks. |
 | **GSON (Google)** | Conversão de JSON (API) para objetos Kotlin. |
 | **HttpClient** | Realização de requisições assíncronas para a API CheapShark. |
-| **Clean Code** | Separação de responsabilidades (Service, Model, Principal). |
 | **Tratamento de Erros** | Uso de `runCatching` e `fold` para evitar falhas em buscas inexistentes. |
 
 ### 🏗️ Arquitetura do Sistema
